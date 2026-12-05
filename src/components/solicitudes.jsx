@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { Modal } from "bootstrap";
-import { solicitudesAPI, resenasAPI } from "../services/api";
+import { solicitudesAPI, resenasAPI } from "../services/Api";
 import { useAuth } from "../context/AuthContext";
 
 /* ------------------------------------------------------------------ */

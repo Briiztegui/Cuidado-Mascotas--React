@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { Routes, Route, Navigate, useNavigate } from "react-router-dom";
 import { useAuth, obtenerDestinoUsuario } from "./context/AuthContext.jsx";
-import PerfilOferente from "./pages/PerfilOferente.jsx";
-import PanelOferente from "./pages/PanelOferente.jsx";
-import SolicitudesRecibidas from "./pages/SolicitudesRecibidas.jsx";
+import PerfilOferente from "./components/PerfilOferente.jsx";
+import PanelOferente from "./components/PanelOferente.jsx";
+import SolicitudesRecibidas from "./components/SolicitudesRecibidas.jsx";
 import MisSolicitudes from "./components/MisSolicitudes.jsx";
 import Resenas from "./components/Resenas.jsx";
 import ExplorarCliente from "./components/ExplorarCliente.jsx";

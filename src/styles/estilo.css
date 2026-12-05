@@ -1,0 +1,483 @@
+/* =========================================================
+   VARIABLES Y ESTILOS GENERALES DE HUELLITAS
+   ========================================================= */
+:root {
+  --color-crema: #e8cfadea;
+  --color-naranja: #EC802B;
+  --color-naranja-hover: #d46d1d;
+  --color-amarillo: #EDC55B;
+  --color-turquesa: #66BCB4;
+  --color-turquesa-oscuro: #4da39b;
+  --color-fondo: #FAF6F1;
+  --color-texto: #2B2623;
+  --fuente-titulos: 'Fredoka', sans-serif;
+  --fuente-principal: 'Nunito', sans-serif;
+}
+
+body {
+  background-color: var(--color-fondo);
+  background-image: url("../assets/perroygato.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--color-texto);
+  font-family: var(--fuente-principal);
+}
+
+h1,
+h2,
+h3,
+h4,
+.titulo-huellitas,
+.font-brand {
+  font-family: var(--fuente-titulos);
+  color: var(--color-texto);
+}
+
+/* =========================================================
+   BARRA DE NAVEGACIÓN Y PIE DE PÁGINA
+   ========================================================= */
+#navbar.navbar {
+  font-family: var(--fuente-principal);
+  box-shadow: 0 2px 10px rgba(43, 38, 35, 0.08);
+}
+
+#navbar.bg-primary {
+  background-color: var(--color-turquesa-oscuro) !important;
+}
+
+#navbar.bg-success {
+  background-color: var(--color-naranja) !important;
+}
+
+#navbar.navbar-huellitas,
+.navbar-huellitas {
+  background-color: rgba(77, 163, 154, 0.836) !important;
+  border-bottom: 2px solid var(--color-crema);
+}
+
+#navbar .navbar-brand {
+  font-family: var(--fuente-titulos);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+#navbar .nav-link {
+  color: rgba(255, 255, 255, 0.92);
+  font-weight: 600;
+}
+
+#navbar .nav-link:hover,
+#navbar .nav-link.active {
+  color: var(--color-amarillo);
+}
+
+#navbar .card,
+#navbar .form-control {
+  border: initial;
+}
+
+.logo-navbar,
+.navbar-logo {
+  width: 100px;
+  height: 100px;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--color-amarillo);
+  background-color: var(--color-crema);
+}
+
+.cl-pie {
+  background-color: var(--color-turquesa-oscuro);
+  font-family: var(--fuente-titulos);
+}
+
+/* =========================================================
+   TARJETAS, BANNERS Y BOTONES COMPARTIDOS
+   ========================================================= */
+.brand-banner {
+  background-color: var(--color-crema);
+  border-bottom: 3px solid var(--color-turquesa);
+}
+
+.brand-logo {
+  height: 100px;
+  width: auto;
+  object-fit: contain;
+}
+
+.card-huellitas,
+.card-resena,
+.card-stat,
+.sol-tarjeta {
+  background-color: #ffffff;
+  border: 2px solid var(--color-crema);
+}
+
+.card-huellitas,
+.sol-tarjeta {
+  border-radius: 1.5rem;
+}
+
+.filter-card,
+#serviciosActivos .card {
+  background-color: #ffffff;
+  border: 1px solid rgba(232, 204, 173, 0.8);
+  border-radius: 1rem;
+}
+
+.filter-card {
+  border-top: 4px solid var(--color-turquesa);
+}
+
+/* Inputs y selects */
+.form-control,
+.form-select {
+  border: 2px solid var(--color-crema);
+}
+
+.input-huellitas {
+  background-color: #ffffff;
+  border: 1.5px solid var(--color-crema);
+  border-radius: 0.85rem;
+  padding: 0.65rem 0.95rem;
+  color: var(--color-texto);
+}
+
+.form-control:focus,
+.form-select:focus,
+.input-huellitas:focus {
+  border-color: var(--color-turquesa);
+  box-shadow: 0 0 0 0.2rem rgba(102, 188, 180, 0.25);
+}
+
+/* Botones principales */
+.btn-pet-primary,
+.btn-mascotas,
+.btn-naranja-huellitas {
+  background-color: var(--color-naranja);
+  border-color: var(--color-naranja);
+  color: #ffffff;
+}
+
+.btn-mascotas,
+.btn-naranja-huellitas {
+  font-family: var(--fuente-titulos);
+  font-size: 1.05rem;
+  letter-spacing: 0.4px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-pet-primary:hover,
+.btn-pet-primary:focus,
+.btn-mascotas:hover,
+.btn-mascotas:focus,
+.btn-naranja-huellitas:hover,
+.btn-naranja-huellitas:focus {
+  background-color: var(--color-naranja-hover);
+  border-color: var(--color-naranja-hover);
+  color: #ffffff;
+}
+
+.btn-pet-outline,
+.btn-turquesa-outline {
+  border: 1.5px solid var(--color-turquesa);
+  color: var(--color-turquesa-oscuro);
+  font-weight: 700;
+}
+
+.btn-pet-outline:hover,
+.btn-turquesa-outline:hover {
+  background-color: var(--color-turquesa);
+  border-color: var(--color-turquesa);
+  color: #ffffff;
+}
+
+/* =========================================================
+   CATÁLOGO Y SERVICIOS (cl-)
+   ========================================================= */
+.cl-saludo,
+.price-tag {
+  font-family: var(--fuente-titulos);
+  color: var(--color-naranja);
+}
+
+.price-tag {
+  font-weight: 700;
+}
+
+.cl-mini {
+  border: 2px solid var(--color-crema);
+}
+
+.cl-icono {
+  width: 48px;
+  height: 48px;
+  font-size: 1.4rem;
+}
+
+.cl-fondo-naranja {
+  background-color: var(--color-naranja);
+}
+
+.cl-fondo-turquesa {
+  background-color: var(--color-turquesa);
+}
+
+.cl-fondo-amarillo {
+  background-color: var(--color-amarillo);
+}
+
+.service-card {
+  border: 2px solid var(--color-crema);
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 12px rgba(43, 38, 35, 0.05);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(43, 38, 35, 0.1);
+}
+
+.service-card .tag-disponibilidad {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+
+.cl-card-banner {
+  background: linear-gradient(135deg, rgba(102, 188, 180, 0.22), rgba(237, 197, 91, 0.25));
+  border-bottom: 1.5px solid var(--color-crema);
+  border-radius: 1.35rem 1.35rem 0 0;
+  padding: 0.9rem 1.25rem;
+}
+
+.cl-card-banner i {
+  font-size: 1.55rem;
+  color: var(--color-naranja);
+}
+
+.badge-turquesa {
+  background-color: var(--color-turquesa);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.badge-categoria {
+  background-color: rgba(102, 188, 180, 0.2);
+  color: var(--color-turquesa-oscuro);
+  font-weight: 700;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+.badge-rating {
+  background-color: rgba(237, 197, 91, 0.3);
+  color: var(--color-texto);
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+/* =========================================================
+   PERFIL Y PANEL DEL OFERENTE
+   ========================================================= */
+.avatar-oferente-box {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: var(--color-fondo);
+  border: 3px solid var(--color-crema);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.3rem;
+  color: var(--color-naranja);
+  margin: 0 auto;
+}
+
+.aviso-privacidad-wa {
+  background-color: rgba(237, 197, 91, 0.24);
+  border-left: 4px solid var(--color-amarillo);
+  border-radius: 0.6rem;
+  padding: 0.55rem 0.85rem;
+  font-size: 0.85rem;
+  color: var(--color-texto);
+}
+
+.caja-disponibilidad {
+  background-color: var(--color-fondo);
+  border: 1.5px solid var(--color-crema);
+  border-radius: 1.15rem;
+}
+
+.fila-dia {
+  background-color: #ffffff;
+  border: 1px solid rgba(232, 204, 173, 0.65);
+  border-radius: 0.85rem;
+  padding: 0.55rem 0.85rem;
+}
+
+.nombre-dia {
+  font-weight: 700;
+  color: var(--color-texto);
+  font-size: 0.95rem;
+}
+
+.btn-franja {
+  border: 1.5px solid var(--color-crema);
+  background-color: #ffffff;
+  color: var(--color-texto);
+  font-weight: 700;
+  font-size: 0.82rem;
+  border-radius: 50rem;
+  padding: 0.35rem 0.85rem;
+  transition: all 0.18s ease-in-out;
+}
+
+.btn-franja:hover {
+  border-color: var(--color-turquesa);
+  background-color: rgba(102, 188, 180, 0.12);
+  color: var(--color-texto);
+}
+
+.btn-check:checked + .btn-franja {
+  background-color: var(--color-turquesa);
+  border-color: var(--color-turquesa-oscuro);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(102, 188, 180, 0.35);
+}
+
+.link-volver-panel {
+  color: var(--color-texto);
+  font-weight: 700;
+  font-size: 0.92rem;
+  text-decoration: underline;
+}
+
+.link-volver-panel:hover {
+  color: var(--color-naranja);
+}
+
+#panelOferenteTabs .nav-link {
+  color: #ffffff;
+  background-color: var(--color-turquesa);
+  border: 2px solid var(--color-crema);
+}
+
+#panelOferenteTabs .nav-link:hover,
+#panelOferenteTabs .nav-link:focus-visible,
+#panelOferenteTabs .nav-link.active {
+  background-color: var(--color-turquesa-oscuro);
+  border-color: var(--color-turquesa-oscuro);
+  color: #ffffff;
+}
+
+#serviciosActivos h3,
+#mensaje {
+  color: var(--color-turquesa-oscuro);
+}
+
+.calendario-grilla {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.of-campo-editando {
+  border: 2px solid var(--color-amarillo) !important;
+}
+
+/* =========================================================
+   SOLICITUDES, RESEÑAS Y ESTADÍSTICAS
+   ========================================================= */
+.sol-estado {
+  padding: 0.3rem 0.8rem;
+  border-radius: 50rem;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.sol-pendiente {
+  background: var(--color-amarillo);
+  color: var(--color-texto);
+}
+
+.sol-aceptada {
+  background: #2f7a73;
+  color: #ffffff;
+}
+
+.sol-rechazada {
+  background: #f6d9d3;
+  color: #a63f2e;
+}
+
+.sol-completada {
+  background: var(--color-crema);
+  color: var(--color-texto);
+}
+
+.sol-naranja {
+  background: var(--color-naranja-hover);
+  color: #ffffff;
+}
+
+.sol-naranja:hover {
+  background: #b85d17;
+  color: #ffffff;
+}
+
+.sol-whatsapp {
+  background: #25d366;
+  color: #112218;
+  font-weight: 700;
+}
+
+.sol-whatsapp:hover {
+  background: #1eb857;
+  color: #112218;
+}
+
+.titulo,
+.stat-numero {
+  font-family: var(--fuente-titulos);
+  color: var(--color-naranja);
+}
+
+.stat-numero {
+  font-size: 2rem;
+  line-height: 1.1;
+}
+
+.estrellas {
+  display: inline-flex;
+  flex-direction: row;
+  gap: 0.25rem;
+}
+
+.estrellas input {
+  position: absolute;
+  opacity: 0;
+}
+
+.estrellas label {
+  font-size: 2.5rem;
+  line-height: 1;
+  color: var(--color-crema);
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.estrellas label:hover,
+.estrellas label:hover ~ label,
+.estrellas input:checked ~ label {
+  color: var(--color-amarillo);
+}
